@@ -1,3 +1,7 @@
+## 1.2.3
+- Fixed iOS build failure caused by podspec name and Swift header mismatch
+- Bumped minimum iOS platform to 13.0
+
 ## 1.2.1
 - Fixed some bugs.
 

@@ -1,6 +1,6 @@
 name: flutter_nearby_connections_plus
 description: Flutter plugin support peer-to-peer connectivity and discovery of nearby devices (maintained fork with bug fixes)
-version: 1.2.2
+version: 1.2.3
 homepage: https://github.com/edgarladeira/flutter_nearby_connections_plus
 repository: https://github.com/edgarladeira/flutter_nearby_connections_plus
 issue_tracker: https://github.com/edgarladeira/flutter_nearby_connections_plus/issues
